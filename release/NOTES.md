@@ -1,4 +1,2 @@
-- Fixed: drive time showed the same (e.g. 4.4 hr) for every listing, and the map showed your own location. Listings are now placed by their town
-- Your home address is looked up in your country, and Settings shows what it found so you can check it
-- Fixed: some photos in the listing preview didn't load
-- New: Hide → Trades & placeholder prices ($1, $123, $1,234...). These no longer skew the typical price either
+- Mileage and transmission are now read from the listing's 'About this vehicle' section (shown in the preview, on cards, and used by miles filters)
+- Preview gallery shows only the listing's real photos; any photo that fails to load is removed automatically
