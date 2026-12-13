@@ -1,3 +1,4 @@
-- Fixed: listings wrongly marked "Pending" (and wrong "listed" dates). Details were sometimes read from other listings on the same page
-- Fixed: listings could be hidden as sold when they weren't
-- Includes the 4.2.2 fixes (year filter, missing pictures)
+- Fixed: drive time showed the same (e.g. 4.4 hr) for every listing, and the map showed your own location. Listings are now placed by their town
+- Your home address is looked up in your country, and Settings shows what it found so you can check it
+- Fixed: some photos in the listing preview didn't load
+- New: Hide → Trades & placeholder prices ($1, $123, $1,234...). These no longer skew the typical price either
