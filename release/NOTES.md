@@ -1,2 +1,3 @@
-- Mileage and transmission are now read from the listing's 'About this vehicle' section (shown in the preview, on cards, and used by miles filters)
-- Preview gallery shows only the listing's real photos; any photo that fails to load is removed automatically
+- Fix: listing previews could show no photos or description when Facebook didn't return the page; the app now shows what it read before
+- Removes non-photo files (sound clips) and duplicate sizes from galleries
+- Logs why a listing page couldn't be read (diag.log) to help troubleshooting
