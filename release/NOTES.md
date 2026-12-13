@@ -1,0 +1,3 @@
+- Fixed: listings wrongly marked "Pending" (and wrong "listed" dates). Details were sometimes read from other listings on the same page
+- Fixed: listings could be hidden as sold when they weren't
+- Includes the 4.2.2 fixes (year filter, missing pictures)

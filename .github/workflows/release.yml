@@ -1,0 +1,33 @@
+# Publishes a GitHub Release whenever release/VERSION changes on main.
+# The app's built-in updater checks the latest release and offers "Update now".
+name: Publish release
+
+on:
+  push:
+    branches: [main]
+    paths: ['release/VERSION']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Create the release (skips if this version already exists)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VER=$(tr -d ' \r\n' < release/VERSION)
+          if gh release view "v$VER" >/dev/null 2>&1; then
+            echo "v$VER is already released - nothing to do."
+            exit 0
+          fi
+          test -s release/MarketplaceFinder.exe
+          gh release create "v$VER" release/MarketplaceFinder.exe \
+            --title "Marketplace Finder $VER" \
+            --notes-file release/NOTES.md \
+            --latest
